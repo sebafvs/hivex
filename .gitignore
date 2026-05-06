@@ -1,0 +1,29 @@
+# Build output
+x64/
+Debug/
+Release/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+ipch/
+
+# Compiled artifacts
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lib
+*.exp
+
+# Hive files — never commit, contain live credential material
+*.hiv
+*.hive
+
+# Other sensitive output
+*.dmp
